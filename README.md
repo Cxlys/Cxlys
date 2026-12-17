@@ -1,12 +1,12 @@
 
 
-# Daniel Casley
-**`Aspiring Software Engineer`**
+# Dan Casley
+**`Hobbyist Developer making tools and trinkets`**
 
-I'm a graduated Computer Scientist, looking for work in the UK 🇬🇧.
+I'm a graduated Computer Scientist from the UK 🇬🇧, learning Agentic Engineering and Programming.
 
 -  Pronouns: `he/him`
--  I’m currently learning C#/ASP.NET/Blazor!
+-  I’m currently learning Agentic Engineering using Claude, while also using its tools to teach myself programming skills, project design and data structures.
 
 <p align="left">
          <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/cxlys?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
@@ -19,17 +19,10 @@ I'm a graduated Computer Scientist, looking for work in the UK 🇬🇧.
 <div style="display: flex; width: 100%;">
   <img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
   <img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"/> 
-  <img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
   <img align="left" alt="JS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
   <img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
   <img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
   <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-</div><br><br>
-
-#### Learning...
-<div style="display: flex; width: 100%;">
-  <img align="left" alt="Django" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" />
-  <img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
 </div><br><br>
 
 #### Want to learn...
