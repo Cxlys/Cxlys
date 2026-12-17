@@ -1,6 +1,3 @@
-
-
-# Dan Casley
 **`Hobbyist Developer making tools and trinkets`**
 
 I'm a graduated Computer Scientist from the UK 🇬🇧, learning Agentic Engineering and Programming.
